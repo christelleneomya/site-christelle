@@ -777,3 +777,66 @@ img {
     display: none;
   }
 }
+/* =========================================
+   CODE COULEUR PÔLE 02 : FIDÉLISATION / CSM
+   ========================================= */
+:root {
+  --csm-primary: #1E4E5F;
+  --csm-hover: #143642;
+  --csm-light: #EAF2F4;
+}
+
+/* 1. Page d'accueil : différenciation des 2 cartes */
+.card-pole-newbiz {
+  border-top: 4px solid var(--primary);
+}
+
+.card-pole-csm {
+  border-top: 4px solid var(--csm-primary);
+}
+
+.card-pole-csm .offer-duration {
+  color: var(--csm-primary);
+}
+
+.card-pole-csm .offer-list li::before {
+  color: var(--csm-primary);
+}
+
+.card-pole-csm .btn-primary {
+  background: linear-gradient(135deg, var(--csm-primary), #2C6E85);
+  box-shadow: 0 8px 20px rgba(30, 78, 95, 0.25);
+}
+
+.card-pole-csm .btn-primary:hover {
+  background: linear-gradient(135deg, var(--csm-hover), var(--csm-primary));
+  box-shadow: 0 12px 28px rgba(30, 78, 95, 0.35);
+}
+
+/* 2. Page fidelisation-client.html (via <body class="theme-csm">) */
+body.theme-csm .badge {
+  background-color: var(--csm-light);
+  color: var(--csm-primary);
+}
+
+body.theme-csm .tag,
+body.theme-csm .hero h1 .highlight,
+body.theme-csm .card-icon,
+body.theme-csm .case-stats li strong,
+body.theme-csm .offer-duration,
+body.theme-csm .offer-list li::before {
+  color: var(--csm-primary);
+}
+
+body.theme-csm .hero-focus {
+  border-left-color: var(--csm-primary);
+}
+
+body.theme-csm .btn-primary {
+  background: linear-gradient(135deg, var(--csm-primary), #2C6E85);
+  box-shadow: 0 8px 20px rgba(30, 78, 95, 0.25);
+}
+
+body.theme-csm .btn-primary:hover {
+  background: linear-gradient(135deg, var(--csm-hover), var(--csm-primary));
+}
